@@ -74,33 +74,36 @@ Let Ri = Rf = 10 KΩ
 
 **LPF:**
   **CIRCUIT DIAGRAM**
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-09 at 2 38 36 PM" src="https://github.com/user-attachments/assets/39d18686-22c0-470f-99f0-6b5c030757c6" />
 
 
   **MODEL GRAPH:**
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/f078bb40-4a69-4f2c-b6f1-c8085ed4eb44" />
 
 
   **TABULATION:**
  
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-09 at 2 38 54 PM" src="https://github.com/user-attachments/assets/981bf943-566a-4aba-b510-2e657785997d" />
 
 
 
 **HPF:**
   **CIRCUIT DIAGRAM**
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/916ccbd1-d797-42c9-87d8-c1a735008c7c" />
 
 
   **MODEL GRAPH:**
 
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-09 at 2 40 23 PM" src="https://github.com/user-attachments/assets/2173f112-32ea-4ba7-8eee-35990e8c0233" />
 
   **TABULATION:**
-
-  **BPF:**
-  **CIRCUIT DIAGRAM**
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-09 at 2 40 48 PM" src="https://github.com/user-attachments/assets/e395a679-3637-4840-8c51-28c006a240f1" />
 
 
   **MODEL GRAPH:**
+<img width="899" height="1599" alt="WhatsApp Image 2026-12-09 at 2 40 52 PM" src="https://github.com/user-attachments/assets/6b1b2875-fdaf-4935-8bed-964bdf09d060" />
 
-
-  **TABULATION:**
+ 
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
